@@ -24,21 +24,23 @@ int main()
 {
     cout << "dinamic masive vector\n";
 
-    vector<int> arr1, arr2;
-    rndAr(arr1, 10);
-    rndAr(arr2, 12);
-    numAr(arr1, 10);
-    numAr(arr1, 12);
-    cout << endl << endl;
-    sortAr(arr1, 10);
-    sortAr(arr2, 12);
-    numAr(arr1, 10);
-    numAr(arr2, 12);
-    cout << endl << endl;
-    vector<int>arr3;
-    arr3.insert(arr3.begin(), arr1.begin(),arr1.end());
-    arr3.insert(arr3.end(), arr2.begin(), arr2.end());
-    numAr(arr3, 10+12);
-    sortAr(arr3, 10 + 12);
-    numAr(arr3, 10 + 12);
+    //vector<int> arr1, arr2;
+    //rndAr(arr1, 10);
+    //rndAr(arr2, 12);
+    //numAr(arr1, 10);
+    //numAr(arr1, 12);
+    //cout << endl << endl;
+    //sortAr(arr1, 10);
+    //sortAr(arr2, 12);
+    //numAr(arr1, 10);
+    //numAr(arr2, 12);
+    //cout << endl << endl;
+    //vector<int>arr3;
+    //arr3.insert(arr3.begin(), arr1.begin(),arr1.end());
+    //arr3.insert(arr3.end(), arr2.begin(), arr2.end());
+    //numAr(arr3, 10+12);
+    //sortAr(arr3, 10 + 12);
+    //numAr(arr3, 10 + 12);
+
+    // 2
 }
